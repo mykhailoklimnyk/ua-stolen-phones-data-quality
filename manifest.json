@@ -1,10 +1,10 @@
 {
   "dataset": "ua-stolen-phones-data-quality",
-  "as_of": "2026-12-14",
-  "observations": 1889,
+  "as_of": "2026-12-16",
+  "observations": 1890,
   "records": {
-    "total": 1190344,
-    "present": 1065924,
+    "total": 1190352,
+    "present": 1065932,
     "closed": 124420
   },
   "coverage": {
@@ -15,15 +15,15 @@
   "artefacts": {
     "agg_by_brand.csv": {
       "bytes": 13000,
-      "sha256": "c9b0c1be970b9c6f0ca36e7e0b49034ce22e83fe334bf19e46a72e98a1481648"
+      "sha256": "7acda9e1bc347820bd9a7baa253cdf2ff35b3ddc54f2e67e3607fba7ed46ff5a"
     },
     "agg_by_ovd.csv": {
       "bytes": 258620,
-      "sha256": "cace5355bfe3b0495ca4c28a5361799804cb91d2d221c9cdb09bdc0ebc74b30d"
+      "sha256": "4b94261dfced77ea1cc214e202d460d92142d61377127bb03216b9a72a767850"
     },
     "agg_by_year.csv": {
       "bytes": 545,
-      "sha256": "8c2cb121ed6f7e280e026390a5c1046ce0ad8b934eea2d848e6759d0d646448f"
+      "sha256": "6f78d0953f41626bbb66053aafedc6f727c162cd8c38b936b603f6cb1a0c1620"
     },
     "agg_closures.csv": {
       "bytes": 21893,
@@ -31,27 +31,27 @@
     },
     "agg_monthly_coverage.csv": {
       "bytes": 3092,
-      "sha256": "f2cec8641873ef026804fc253a5bf1596a37fc1d94f1c50fe8ed9607b2f1ef2f"
+      "sha256": "8c49af8b6b1915e1bc97c719679554938a9ec67a087fab094976d2f19c406d56"
     },
     "agg_observations.csv": {
-      "bytes": 46990,
-      "sha256": "4345bf1641857a81697a3af1a5cd3bf55c6b5bbbb8a35d1cebd992c912a2d616"
+      "bytes": 47015,
+      "sha256": "06fd2078f082c1774f0789e9e25d074bf46006af42eb6d56a0b546a311c373e0"
     },
     "dict_tac.csv": {
-      "bytes": 469552,
-      "sha256": "a94f820d871c2e3092fe416fd382aed1ae0d0991a647724152d20a28e241b133"
+      "bytes": 469553,
+      "sha256": "516077a11880ffabfcd5b35b33841eb62e5bddf7d190ef36abd08aa16fd09973"
     },
     "record_changes.parquet": {
-      "bytes": 11763427,
-      "sha256": "c062e233e2e806367c2474b9ced048294068ab206f9c18bc8effbb581a9487ec"
+      "bytes": 11766027,
+      "sha256": "887c324055633b1702e05d81266be6fea3eeda5096992758cb27bc71e51f36bb"
     },
     "records.parquet": {
-      "bytes": 56498820,
-      "sha256": "1928bbf18ec9635043d11d52ec245a8d88cdb8b9b0e6d5a3140d478d84427619"
+      "bytes": 56496067,
+      "sha256": "7981cfa610246670067651d72abf7830707e7b941d50473ce6d20be4a0b1d26f"
     },
     "snapshots.csv": {
-      "bytes": 686020,
-      "sha256": "737a9c9ac42cb39cd5db790df3cc7779d0bee651e1c6c972a8558f95cdeb5e69"
+      "bytes": 686370,
+      "sha256": "c10b7d2c484243ed473a509b7872da9454163980fdd7b567ffb38c72606f32d9"
     }
   }
 }
